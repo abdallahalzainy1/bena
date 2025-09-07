@@ -2,7 +2,7 @@ name: proft
 description: "A new Flutter project."
 publish_to: 'none'
 
-version: 1.0.7+1
+version: 1.0.7+9
 
 environment:
   sdk: ^3.6.1
@@ -26,34 +26,30 @@ dependencies:
   flutter_time_picker_spinner: ^2.0.0
   shimmer: ^3.0.0
   google_fonts: ^6.3.1
-
-  
-  
+  flutter_colorpicker: ^1.1.0
+  shared_preferences: ^2.5.3
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^5.0.0
   flutter_launcher_icons: ^0.14.3
-  fl_chart: ^0.70.2
-  cloud_firestore: ^5.6.3
   firebase_storage: ^12.4.2
   image_picker: ^1.1.2
-  
+
 flutter:
-  assets:
-     - assets/
-
-      
-
   uses-material-design: true
+  assets:
+    - assets/
+    - assets/videos/Bena.mp4
 
-flutter_icons:
+flutter_launcher_icons:
   android: true
   ios: true
-  image_path: "assets/tahadi.png"
-  adaptive_icon_background: "0xFFF5B905" # خلفية الأيقونة (يمكنك تغييرها)
-  adaptive_icon_foreground: "assets/tahadi.png"
+  image_path: "assets/app_ico.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/app_ico.png"
+  remove_alpha_ios: true  # يحذف الشفافية من أيقونات iOS
 
 dependency_overrides:
-  fl_chart: ^0.71.0  # أو 0.70.2 حسب ما تفضله
+  fl_chart: ^0.71.0

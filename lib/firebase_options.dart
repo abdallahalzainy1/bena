@@ -26,10 +26,7 @@ class DefaultFirebaseOptions {
       case TargetPlatform.android:
         return android;
       case TargetPlatform.iOS:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for ios - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return ios;
       case TargetPlatform.macOS:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for macos - '
@@ -50,21 +47,30 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyC7XD8kGfEtAr5RDpdtRI5P0FVOKJsxgxo',
-    appId: '1:140546834770:android:82a4658c3d33bd310f7a8b',
-    messagingSenderId: '140546834770',
-    projectId: 'popu-5017d',
-    storageBucket: 'popu-5017d.firebasestorage.app',
+    apiKey: 'AIzaSyDcoJnNlYnawvmhTRju4AU6wWtw2UKLaHY',
+    appId: '1:174580070645:android:109b9a52851d545c3bedbc',
+    messagingSenderId: '174580070645',
+    projectId: 'proft-433d9',
+    storageBucket: 'proft-433d9.firebasestorage.app',
+  );
+
+  static const FirebaseOptions ios = FirebaseOptions(
+    apiKey: 'AIzaSyDEqUKIOULgbwYyJTDwMwqgRVpQkuDs03Q',
+    appId: '1:174580070645:ios:e3433181277d953c3bedbc',
+    messagingSenderId: '174580070645',
+    projectId: 'proft-433d9',
+    storageBucket: 'proft-433d9.firebasestorage.app',
+    iosBundleId: 'com.zaynix.proft',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
     apiKey: 'AIzaSyDPkG-aZr78c0yIQuJ6qGffj2gM4vB5jQY',
-    appId: '1:140546834770:web:adf9b0e37e0ae9310f7a8b',
+    appId: '1:140546834770:web:7ac940d037aedae50f7a8b',
     messagingSenderId: '140546834770',
     projectId: 'popu-5017d',
     authDomain: 'popu-5017d.firebaseapp.com',
     storageBucket: 'popu-5017d.firebasestorage.app',
-    measurementId: 'G-F8J2EBCF4V',
+    measurementId: 'G-8YYME1LHJR',
   );
 
 }

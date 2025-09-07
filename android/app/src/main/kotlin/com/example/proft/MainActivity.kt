@@ -1,4 +1,4 @@
-package com.zamo.proft
+package com.mohassan.proft
 
 import android.app.usage.UsageStats
 import android.app.usage.UsageStatsManager
@@ -11,9 +11,18 @@ import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
 import java.util.Calendar
+import android.os.Bundle
+import android.view.WindowManager
 
 class MainActivity : FlutterActivity() {
-    private val CHANNEL = "com.zamo.proft/screentime"
+    private val CHANNEL = "com.mohassan.proft/screentime"
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        
+        // ✅ منع الشاشة من الإغلاق طول ما الابلكيشن شغال
+        window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+    }
 
     override fun configureFlutterEngine(@NonNull flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
